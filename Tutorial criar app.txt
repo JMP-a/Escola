@@ -1,0 +1,9 @@
+Como criar o app pro trabalho da Larissa
+
+1 - Arquivos; Tenha tudo certinho e postado no GitHub
+2 - Pages; Coloque o repositório criado no pages
+3 - App; Vá no site "URL to App" e coloque o link do pages e arrume certinho
+4 - Vírus; Jogue o arquivo no site "VirusTotal" pra vr se é seguro
+5 - MediaFire; oste o arquivo em .apk no MediaFire
+6 - Máquina; Baixe em uma maquina virtual (BlueStack recomendado) pelo media fire e teste
+7- Baixe o app :D
